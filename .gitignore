@@ -1,0 +1,10 @@
+*.env
+
+*.fig
+*.xd
+
+faire.txt
+
+.DS_Store
+.prettierignore
+

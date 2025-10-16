@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #F3F4F6 url('resources/background-image@2x.png') no-repeat center top;
+    background-size: 100% 225px;
+    font-family: 'Inter', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: 1fr 6fr;
+    justify-content: center;
+}
+
+.title {
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 24px; 
+}
+
+.items {
+    background-color: #1D1D1F;
+    border-radius: 40px;
+    padding: 7px 15px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    width: 95vw;
+    justify-content: center;
+    background-color: #ffffff;
+    border-radius: 15px;
+    font-size: 16px;
+    height: min-content;
+}
+
+.summary {
+    background-color: #E5E7EB;
+    border-radius: 15px 0 0 15px;
+}
+
+.device {
+    margin: 30px;
+    display: grid;
+    position: relative;
+    grid-template-columns: 1fr 5fr;
+}
+
+.image {
+    width: 100px;
+    height: 100px;
+    background-color: #F3F4F6;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+}
+
+img {
+    height: 75px;
+}
+
+.product-info {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    color: #1D1D1F;
+    font-weight: 600;
+    line-height: 25px;
+}
+
+.quantity-delete {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    color: #394150;
+    font-weight: normal;
+}
+
+.type {
+    color: #394150;
+}
+
+hr {
+    border: 2px #D2D5DA solid;
+    margin: 0 30px 30px 30px;
+}
+
+.coupon {
+    margin: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.coupon input {
+    width: 79%;
+    height: 50px;
+    border-radius: 10px;
+    border: 1px #D2D5DA solid;
+}
+
+.coupon input::placeholder{
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    padding-left: 15px;
+}
+
+.coupon button {
+    width: 150px;
+    border: none;
+    background-color: #1D1D1F;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.totals {
+    margin: 0 30px 30px 30px;
+    line-height: 30px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    color: #394150;
+}
+
+.total {
+    color: #1D1D1F;
+}
+
+form {
+    margin: 30px;
+    display: grid;
+    font-weight: 600;
+}
+
+form h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1D1D1F;
+    font-family: 'Inter' sans-serif;
+}
+
+form label {
+    margin-top: 30px;
+    color: #394150;
+    margin-bottom: 15px;
+}
+
+form input,
+select {
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: #E5E7EB;
+    border: 1px #D2D5DA solid;
+}
+
+form input::placeholder {
+    padding-left: 15px;
+    color: #394150;
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+}
+
+form button {
+    background-color: #1D1D1F;
+    color: #ffffff;
+    font-family: 'Inter' sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.informations {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.zone {
+    display: grid;
+    width: 48%;
+}
+
+@media (max-width: 650px) {
+    body {
+        overflow: scroll;
+    }
+    .container {
+        grid-template-columns: 1fr;
+    }
+    .title {
+        margin: 50px;
+    }
+}
